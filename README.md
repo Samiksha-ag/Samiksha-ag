@@ -16,7 +16,6 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Samiksha-ag&label=Profile%20Views&color=7C3AED&style=flat-square)
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Yes-22C55E?style=flat-square)
-![Batch](https://img.shields.io/badge/Graduation-2027-6366F1?style=flat-square)
 
 </div>
 
@@ -24,16 +23,18 @@
 
 ## 👩‍💻 About Me
 
-<img align="right" alt="Coding Animation" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" alt="Coding Animation" width="270" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-- 🎓 Final-year B.Tech student at Galgotias College of Engineering and Technology.
-- 💻 Full Stack Software Developer specializing in the MERN stack.
-- 🤖 Building AI-integrated applications that solve real-world problems.
-- ☁️ Experience with cloud deployment and REST API development.
-- 🧩 Passionate about Data Structures and Algorithms.
-- 🏆 CosmoHacks 2025 Finalist and SIH 2025 Internal Round Qualifier.
-- 🌱 Currently exploring System Design and Generative AI.
-- 💼 Open to SDE internships and full-time opportunities.
+Hi, I'm **Samiksha Agrawal**, a final-year B.Tech student at Galgotias College of Engineering and Technology.
+
+I enjoy building software that solves real-world problems and makes people's lives easier.
+
+- 💻 Full Stack Development & AI Integration
+- ☁️ Cloud Deployment & Backend Development
+- 🧩 Data Structures & Problem Solving
+- 🏆 Hackathon Finalist
+- 🌱 Exploring System Design & Generative AI
+- 💼 Open to Software Development Opportunities
 
 <br clear="both"/>
 
@@ -45,48 +46,142 @@
 
 ### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,js,py&theme=dark"/>
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<table>
+<tr>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="48" alt="C++"/>
+<br>C++
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" alt="JavaScript"/>
+<br>JavaScript
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="48" alt="SQL"/>
+<br>SQL
+</td>
+</tr>
+</table>
 
 ### 🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,react,redux,tailwind,materialui,vite&theme=dark"/>
+<table>
+<tr>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" alt="HTML"/>
+<br>HTML
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" alt="CSS"/>
+<br>CSS
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" alt="React"/>
+<br>React.js
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=redux&theme=dark" width="48" alt="Redux"/>
+<br>Redux Toolkit
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" alt="Tailwind"/>
+<br>Tailwind CSS
+</td>
+</tr>
+</table>
 
 ### ⚙️ Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi&theme=dark"/>
-
-<br/>
-
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-2563EB?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+<table>
+<tr>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" alt="Node.js"/>
+<br>Node.js
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" alt="Express"/>
+<br>Express.js
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48" alt="FastAPI"/>
+<br>FastAPI
+</td>
+<td align="center" width="100">
+<img src="https://cdn.simpleicons.org/socketdotio/8B5CF6" width="48" alt="Socket.io"/>
+<br>Socket.io
+</td>
+</tr>
+</table>
 
 ### 🗄️ Databases
 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres&theme=dark"/>
+<table>
+<tr>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" alt="MongoDB"/>
+<br>MongoDB
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" alt="PostgreSQL"/>
+<br>PostgreSQL
+</td>
+</tr>
+</table>
 
 ### ☁️ Cloud & Deployment
 
-<img src="https://skillicons.dev/icons?i=aws,docker,nginx,vercel&theme=dark"/>
-
-<br/>
-
-![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)
-![AWS EC2](https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge)
-![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge)
+<table>
+<tr>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" alt="AWS"/>
+<br>AWS
+<br><sub>EC2 & S3</sub>
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" alt="Docker"/>
+<br>Docker
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" alt="Vercel"/>
+<br>Vercel
+</td>
+<td align="center" width="100">
+<img src="https://cdn.simpleicons.org/render/8B5CF6" width="48" alt="Render"/>
+<br>Render
+</td>
+<td align="center" width="100">
+<img src="https://cdn.simpleicons.org/cloudinary/3448C5" width="48" alt="Cloudinary"/>
+<br>Cloudinary
+</td>
+<td align="center" width="100">
+<img src="https://cdn.simpleicons.org/pm2/2B90D9" width="48" alt="PM2"/>
+<br>PM2
+</td>
+</tr>
+</table>
 
 ### 🛠️ Developer Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark"/>
-
-<br/>
-
-![Parcel](https://img.shields.io/badge/Parcel-E7A95D?style=for-the-badge)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
+<table>
+<tr>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git"/>
+<br>Git
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub"/>
+<br>GitHub
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" alt="Postman"/>
+<br>Postman
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" alt="VS Code"/>
+<br>VS Code
+</td>
+</tr>
+</table>
 
 ### 🤖 AI & Intelligent Applications
 
@@ -106,10 +201,14 @@
 ![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-6D28D9?style=for-the-badge)
 ![OOP](https://img.shields.io/badge/Object%20Oriented%20Programming-2563EB?style=for-the-badge)
 ![DBMS](https://img.shields.io/badge/DBMS-0891B2?style=for-the-badge)
+
 ![OS](https://img.shields.io/badge/Operating%20Systems-7C3AED?style=for-the-badge)
 ![CN](https://img.shields.io/badge/Computer%20Networks-4338CA?style=for-the-badge)
-![Microservices](https://img.shields.io/badge/Microservices-0369A1?style=for-the-badge)
-![RBAC](https://img.shields.io/badge/Role%20Based%20Access%20Control-4F46E5?style=for-the-badge)
+
+![REST API](https://img.shields.io/badge/REST%20APIs-2563EB?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT%20Authentication-7C3AED?style=flat-square)
+![Microservices](https://img.shields.io/badge/Microservices-0369A1?style=flat-square)
+![RBAC](https://img.shields.io/badge/Role%20Based%20Access%20Control-4F46E5?style=flat-square)
 
 </div>
 
@@ -122,31 +221,59 @@
 > Making trusted and affordable healthcare more accessible to urban communities.
 
 ![Status](https://img.shields.io/badge/Status-Deployed%20MVP-22C55E?style=flat-square)
-![Roles](https://img.shields.io/badge/User%20Roles-4-7C3AED?style=flat-square)
-![APIs](https://img.shields.io/badge/REST%20APIs-33-2563EB?style=flat-square)
-![Modules](https://img.shields.io/badge/Modules-9-0891B2?style=flat-square)
-![Screens](https://img.shields.io/badge/Screens-27-6366F1?style=flat-square)
-![Database](https://img.shields.io/badge/DB%20Collections-10-16A34A?style=flat-square)
 
-FikrNot is an AI-enabled full-stack healthcare platform designed to help low-income urban families discover healthcare providers, compare diagnostic test prices and book appointments.
-
-**Key Features**
-
-- Four role-based dashboards: Patient, Doctor, Lab and Admin.
-- Doctor and lab verification workflow.
-- Geospatial search using MongoDB 2dsphere indexes.
-- Appointment booking and diagnostic test price comparison.
-- AI-powered healthcare navigation with rule-based red-flag checks.
-- JWT authentication and role-based authorization.
-- Document uploads, complaint management and admin audit logs.
+FikrNot helps low-income urban families find nearby doctors and diagnostic labs, compare healthcare prices and book appointments through an AI-assisted platform.
 
 **Tech Stack**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,tailwind,vite,vercel&theme=dark"/>
+<table>
+<tr>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=react&theme=dark" width="40"/>
+<br><sub>React.js</sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="40"/>
+<br><sub>Node.js</sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=express&theme=dark" width="40"/>
+<br><sub>Express.js</sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="40"/>
+<br><sub>MongoDB</sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="40"/>
+<br><sub>Tailwind CSS</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="40"/>
+<br><sub>Vercel</sub>
+</td>
+<td align="center" width="90">
+<img src="https://cdn.simpleicons.org/render/8B5CF6" width="40"/>
+<br><sub>Render</sub>
+</td>
+<td align="center" width="90">
+<img src="https://cdn.simpleicons.org/cloudinary/3448C5" width="40"/>
+<br><sub>Cloudinary</sub>
+</td>
+<td align="center" width="90">
+<img src="https://cdn.simpleicons.org/leaflet/199900" width="40"/>
+<br><sub>Leaflet</sub>
+</td>
+<td align="center" width="90">
+<img src="https://cdn.jsdelivr.net/gh/lucide-icons/lucide@main/icons/brain-circuit.svg" width="40"/>
+<br><sub>LLM API</sub>
+</td>
+</tr>
+</table>
 
-`LLM API` `Cloudinary` `Leaflet` `Render` `JWT` `MongoDB Atlas`
-
-*Deployed MVP with demonstration data. The AI assistant is designed for healthcare navigation, not diagnosis or prescriptions.*
+*Deployed MVP with demonstration data. AI assistance is for healthcare navigation, not medical diagnosis.*
 
 [![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samiksha-ag/FikrNot-Health)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://fikrnot.vercel.app/login)
@@ -157,56 +284,97 @@ FikrNot is an AI-enabled full-stack healthcare platform designed to help low-inc
 
 > Connecting talent with opportunities through intelligent recruitment.
 
-![Full Stack](https://img.shields.io/badge/Full%20Stack-MERN-22C55E?style=flat-square)
-![AI](https://img.shields.io/badge/AI-Recommendation%20Engine-7C3AED?style=flat-square)
-![AWS](https://img.shields.io/badge/Deployment-AWS-FF9900?style=flat-square)
-
-A full-stack recruitment platform with dedicated workflows for recruiters, administrators and job seekers.
-
-**Key Features**
-
-- Role-based authentication using JWT and bcrypt.
-- Real-time recruiter–applicant chat using Socket.io.
-- AI job recommendation microservice using FastAPI.
-- TF-IDF vectorization and cosine similarity.
-- Resume uploads to AWS S3 with ATS-style keyword matching.
-- AWS EC2 deployment with Nginx and PM2.
+JobSphere helps job seekers find relevant opportunities through personalized job recommendations, resume matching and real-time communication with recruiters.
 
 **Tech Stack**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,py,fastapi,aws,docker,nginx&theme=dark"/>
+<table>
+<tr>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=react&theme=dark" width="40"/>
+<br><sub>React.js</sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="40"/>
+<br><sub>Node.js</sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=express&theme=dark" width="40"/>
+<br><sub>Express.js</sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="40"/>
+<br><sub>MongoDB</sub>
+</td>
+<td align="center" width="90">
+<img src="https://cdn.simpleicons.org/socketdotio/8B5CF6" width="40"/>
+<br><sub>Socket.io</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="40"/>
+<br><sub>FastAPI</sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=aws&theme=dark" width="40"/>
+<br><sub>AWS</sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=docker&theme=dark" width="40"/>
+<br><sub>Docker</sub>
+</td>
+<td align="center" width="90">
+<img src="https://cdn.simpleicons.org/pm2/2B90D9" width="40"/>
+<br><sub>PM2</sub>
+</td>
+<td align="center" width="90">
+<img src="https://cdn.simpleicons.org/jsonwebtokens/8B5CF6" width="40"/>
+<br><sub>JWT</sub>
+</td>
+</tr>
+</table>
 
-`Socket.io` `JWT` `AWS EC2` `AWS S3` `PM2`
-
-[![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samiksha-ag/JobSphere)
+[![Repositories](https://img.shields.io/badge/View%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samiksha-ag?tab=repositories)
 
 ---
 
 ### 03. 🍔 Swiggy Clone — Live API Driven Frontend
 
-> A responsive food discovery application built with live API integration.
+> Making restaurant and food discovery seamless.
 
-![Frontend](https://img.shields.io/badge/Frontend-React-0891B2?style=flat-square)
-![API](https://img.shields.io/badge/Integration-Live%20REST%20API-7C3AED?style=flat-square)
-
-A React-based food discovery application that fetches restaurant and menu information through live REST APIs.
-
-**Key Features**
-
-- Live restaurant and menu data.
-- Redux Toolkit cart management.
-- React Router navigation.
-- Vegetarian and non-vegetarian filtering.
-- Collapsible menu sections.
-- Shimmer loading interface.
+A responsive food discovery application that allows users to explore restaurants, browse live menus, filter food preferences and manage their cart.
 
 **Tech Stack**
 
-<img src="https://skillicons.dev/icons?i=react,redux,js,tailwind&theme=dark"/>
+<table>
+<tr>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=react&theme=dark" width="40"/>
+<br><sub>React.js</sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=redux&theme=dark" width="40"/>
+<br><sub>Redux Toolkit</sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=js&theme=dark" width="40"/>
+<br><sub>JavaScript</sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="40"/>
+<br><sub>Tailwind CSS</sub>
+</td>
+<td align="center" width="90">
+<img src="https://cdn.simpleicons.org/reactrouter/CA4245" width="40"/>
+<br><sub>React Router</sub>
+</td>
+</tr>
+</table>
 
-`REST API` `React Router` `Parcel`
+`REST APIs` `Parcel`
 
-[![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samiksha-ag/Swiggy-Live-API)
+[![Repositories](https://img.shields.io/badge/View%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samiksha-ag?tab=repositories)
 
 ---
 
@@ -224,13 +392,13 @@ A React-based food discovery application that fetches restaurant and menu inform
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Samiksha-ag&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Samiksha-ag&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats"/>
 
-<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samiksha-ag&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samiksha-ag&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Samiksha-ag&theme=tokyonight&hide_border=true&border_radius=10"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=Samiksha-ag&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak"/>
 
 </div>
 
@@ -240,7 +408,7 @@ A React-based food discovery application that fetches restaurant and menu inform
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Samiksha-ag&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Samiksha-ag&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%" alt="GitHub Trophies"/>
 
 </div>
 
@@ -250,18 +418,18 @@ A React-based food discovery application that fetches restaurant and menu inform
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Samiksha-ag&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Samiksha-ag&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
 
 </div>
 
 ---
 
-## 🧩 Coding Profiles
+## 🧩 Competitive Programming
 
 <div align="center">
 
 <a href="https://leetcode.com/u/samiksha_8755/">
-<img src="https://leetcard.jacoblin.cool/samiksha_8755?theme=dark&font=Fira%20Code&ext=heatmap" width="65%"/>
+<img src="https://leetcard.jacoblin.cool/samiksha_8755?theme=dark&font=Fira%20Code&ext=heatmap" width="65%" alt="LeetCode Stats"/>
 </a>
 
 <br/><br/>
