@@ -404,25 +404,9 @@ A responsive food discovery application that allows users to explore restaurants
 
 ---
 
-## 🏅 GitHub Trophies
 
-<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Samiksha-ag&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%" alt="GitHub Trophies"/>
 
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Samiksha-ag&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
-
-</div>
-
----
 
 ## 🧩 Competitive Programming
 
